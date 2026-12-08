@@ -1,0 +1,23 @@
+* {
+        padding: 0;
+        margin: 0;
+      }
+      canvas {
+        background: #eee;
+        display: block;
+        margin: 0 auto;
+      }
+      #install{
+        position:fixed;
+        right:5%;
+        top:5%;
+        z-index: 100;
+        width:auto;
+        height:auto;
+        background-color:lightblue;
+        border: 2px solid darkblue;
+        border-radius:50%;
+        padding:15px;
+        font-family:mono;
+        font-size:19px;
+}

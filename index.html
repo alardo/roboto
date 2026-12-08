@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+	<link rel="manifest" href="./manifest.json">
+	<link rel="stylesheet" href="./style.css">
+    <title>Roboto</title>
+  </head>
+  <body>
+    
+    <canvas id="myCanvas" width="480" height="320"></canvas>
+    <button id="install" hidden>Install Roboto App</button>
+<div style="display:none;">
+  <img id="source1" src="assets/rob.png/1.png" />
+  <img id="source0" src="assets/rob.png/0.png" />
+  <img id="source2" src="assets/rob.png/2.png" />
+  <img id="source3" src="assets/rob.png/3.png" />
+    <img id="source4" src="assets/rob.png/4.png" />
+  <img id="source5" src="assets/rob.png/5.png" />
+  <img id="source6" src="assets/rob.png/6.png" />
+  <img id="source7" src="assets/rob.png/7.png" />
+  <img id="source8" src="assets/rob.png/8.png" />
+    <img id="source9" src="assets/rob.png/9.png" /> 
+    <img id="source10" src="assets/rob.png/10.png" />  
+  <img id="sourceh" src="assets/misc/h.png" />
+  <img id="sourceb" src="assets/misc/butt.png" />
+  <img id="sourcem" src="assets/misc/meat.png" />
+  <img id="sourcebs" src="assets/misc/butts.png" />
+  <img id="sourcemo" src="assets/misc/moon.png" />
+  <img id="sourcehe" src="assets/misc/heart.png" />
+   <img id="sourceba" src="assets/misc/ball.png" />
+      <img id="sourcebar" src="assets/misc/barcode.png" />
+    <img id="sourceblo" src="assets/misc/balloon.png" />
+    <img id="sourcebg" src="assets/misc/bg.png" />
+    
+      <canvas id="canvas2" width="100" height="100"></canvas>
+      
+      <div id="reader" width="600px"></div>
+      <input type="file" id="inp" accept="image/*">
+  </div>
+  <script src="./quagga.min.js"></script>
+  <script src="./html5-qrcode.min.js"></script>
+  <script src="./main.js"></script>
+
+  <script>
+  if('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js', { scope: './' });
+  }
+  </script>
+  </body>
+</html>

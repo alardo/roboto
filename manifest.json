@@ -1,0 +1,18 @@
+{
+    "lang": "en-us",
+    "id": "roboto-app",
+    "name": "Roboto Pet",
+    "short_name": "Roboto",
+    "description": "Barcode eater robot pet!",
+    "start_url": "./",
+    "background_color": "#2f3d58",
+    "theme_color": "#2f3d58",
+    "orientation": "portrait",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "./assets/misc/h.png",
+            "sizes": "512x512"
+        }
+    ]
+}
